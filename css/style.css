@@ -1,0 +1,224 @@
+body {
+    background-color: black;
+}
+
+.topPageHolder {
+    width: 1440px;
+    height: 90px;
+    position: sticky;
+    top: 0;
+}
+
+.topPage {
+    width: 1440px;
+    height: 90px;
+    padding: 16px 82px;
+    display: flex;
+    gap: 64px;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.8) 100%);
+}
+
+.searchAndGenerBox {
+    width: 1096px;
+    height: 48px;
+    display: flex;
+    gap: 64px;
+    align-items: center;
+}
+
+.searchBar {
+    width: 916px;
+    height: 48px;
+    min-width: 250px;
+    justify-content: space-between;
+    padding: 12px 20px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    background: rgb(26, 26, 26);
+    font-size: 14px;
+    color: rgb(121, 121, 121);
+}
+
+.lableSearchBar {
+    position: relative;
+}
+
+.searchIcon {
+    position: absolute;
+    top: 12px;
+    right: 20px;
+}
+
+.genres {
+    width: 116px;
+    height: 24px;
+    text-align: right;
+    background-color: initial;
+    border: none;
+    outline: none;
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+}
+
+.genres option {
+    color: black;
+}
+
+.carts {
+    width: 243px;
+    height: 440px;
+    padding-bottom: 16px;
+    border-radius: 5px;
+    background: rgba(27, 27, 27, 1);
+    overflow: hidden;
+}
+
+.paginationDots {
+    width: 393px;
+    height: 44px;
+    top: 616px;
+    left: 524px;
+    position: fixed;
+}
+
+.layoutSlider {
+    width: 96px;
+    height: 24px;
+    border-radius: 50px;
+    top: 10px;
+    left: 148px;
+    padding-top: 8px;
+    padding-right: 12px;
+    padding-bottom: 8px;
+    padding-left: 12px;
+    gap: 8px;
+
+}
+
+.heroSlider {
+    position: relative;
+    z-index: -1;
+    top: -90px;
+}
+
+.heroSlider,
+.slide {
+    width: 1440px;
+    height: 688px;
+}
+
+.movieDetailse {
+    width: 432px;
+    height: 236px;
+    position: absolute;
+    top: 210px;
+    left: 82px;
+    gap: 24px;
+}
+
+
+.movieDetailse {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    filter: drop-shadow(0px 4px 4px 0px rgba(0, 0, 0, 0.25));
+}
+
+.genresBig {
+    border: 1px solid white;
+    border-radius: 30px;
+    padding-top: 8px;
+    padding-right: 16px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    gap: 8px;
+    color: white;
+}
+
+.leftPart {
+    width: 602px;
+    height: 688px;
+    top: -688px;
+    background: linear-gradient(272deg, rgba(0, 0, 0, 0) 4.17%, rgba(0, 0, 0, 0.8) 100%);
+    position: relative;
+}
+
+.dotsHolder {
+    width: 1440px;
+    height: 200px;
+    position: absolute;
+    top: 488px;
+    z-index: 1;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0) 4.17%, #000000 100%);
+}
+
+.pageController {
+    width: 393px;
+    height: 44px;
+    top: 616px;
+    left: 524px;
+    position: relative;
+}
+
+.movies {
+    width: 1440px;
+    height: 1832px;
+    padding: 0 64px;
+    display: grid;
+    margin-top: 24px;
+    grid-template-columns: repeat(5, auto);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.buttomCarts {
+    padding-right: 20px;
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+.nameMovie {
+    color: white;
+    margin-bottom: 8px;
+}
+
+.genresCarts {
+    font-weight: 500;
+    color: rgba(188, 188, 188, 1);
+    margin-bottom: 16px;
+}
+
+.score i {
+    width: 18px;
+    height: 18px;
+}
+
+.score {
+    color: rgba(188, 188, 188, 1);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+}
+
+.scoreAndInfoButton {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.infoButton {
+    width: 95px;
+    height: 36px;
+    border-radius: 10px;
+    padding-top: 8px;
+    padding-right: 16px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    background: rgba(40, 40, 40, 1);
+    box-shadow: 0px 6px 15px -2px rgba(16, 24, 40, 0.16);
+    border: none;
+    font-weight: bold;
+    color: rgba(28, 151, 255, 1);
+}
