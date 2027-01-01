@@ -65,7 +65,7 @@ body {
     color: black;
 }
 
-.carts {
+.movie-card {
     width: 243px;
     height: 440px;
     padding-bottom: 16px;
@@ -173,42 +173,44 @@ body {
     gap: 24px;
 }
 
-.buttomCarts {
+.movie-card__info {
     padding-right: 20px;
     padding-left: 20px;
     margin-top: 10px;
+    overflow: hidden;
 }
 
-.nameMovie {
+.movie-card__title {
     color: white;
     margin-bottom: 8px;
+    width: max-content;
 }
 
-.genresCarts {
+.movie-card__genres {
     font-weight: 500;
     color: rgba(188, 188, 188, 1);
     margin-bottom: 16px;
 }
 
-.score i {
+.movie-card__rating i {
     width: 18px;
     height: 18px;
 }
 
-.score {
+.movie-card__rating {
     color: rgba(188, 188, 188, 1);
     font-weight: 500;
     display: flex;
     align-items: center;
 }
 
-.scoreAndInfoButton {
+.movie-card__footer {
     display: flex;
     justify-content: space-between;
     padding: 0 20px;
 }
 
-.infoButton {
+.movie-card__details-button {
     width: 95px;
     height: 36px;
     border-radius: 10px;
@@ -221,4 +223,24 @@ body {
     border: none;
     font-weight: bold;
     color: rgba(28, 151, 255, 1);
+}
+
+.movie-card__poster {
+    width: 244px;
+    height: 304px;
+}
+
+
+.movie-card__title--scroll:hover {
+    animation: scrollLeft 8s ease-out 0s 1 alternate forwards;
+}
+
+@keyframes scrollLeft {
+    from {
+        transform: translate(0);
+    }
+
+    to {
+        transform: translate(-100%);
+    }
 }
